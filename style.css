@@ -1,0 +1,2654 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Quicksand:wght@300..700&display=swap');
+
+:root {
+    --main-color: #0F0608;
+    --main-color-80: #150A0E;
+    --main-color-60: #1A0D11;
+    --main-color-40: #2C1A20;
+    --main-color-20: #3D272F;
+
+    --red: #6B1F28;
+    --red-80: #8C2C36;
+    --red-60: #A73844;
+    --red-40: #C04451;
+    --red-20: #D95360;
+
+    --ivory: #FDF6F2;
+    --ivory-80: #FAEDEA;
+    --ivory-60: #F6E4E1;
+    --ivory-40: #F2DBD7;
+    --ivory-20: #EED4CF;
+}
+
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: var(--main-color-80);
+    overflow-x:hidden;
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-image: url('assets/img/Texture.png');
+    background-repeat: repeat-y;
+    background-size: cover;
+    background-position: top center;
+    z-index:-9;
+    filter:opacity(36%); 
+}
+
+
+h1 {
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(2.5rem, 2.333rem + 0.556vw, 3rem);
+    color: var(--ivory-20);
+}
+
+h2 {
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(2.25rem, 2.167rem + 0.278vw, 2.5rem);
+    color: var(--ivory-20);
+}
+
+h3 {
+    
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-size: clamp(1.8rem, 1.567rem + 0.778vw, 2.5rem);
+    font-style: italic;
+    
+}
+
+h4 {
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-size: clamp(1.875rem, 1.75rem + 0.417vw, 2.25rem);
+    font-style: italic;
+}
+
+h5 {
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-size: clamp(1.4rem, 1.2rem + 0.667vw, 2rem);
+    font-style: italic;
+    
+}
+
+p {
+    font-family: "Inter";
+    font-size: clamp(1rem, 0.833rem + 0.556vw, 1.5rem);
+    font-weight: 200;
+}
+
+strong {
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-size: clamp(1.4rem, 1.2rem + 0.667vw, 2rem);
+    font-style: italic;
+}
+
+/* ----------------------------------------------------------------------- BUTTONS ------------------------------------ */
+
+.btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 9px;
+    border: none;
+    width: 11rem;
+    height: 2.93rem;
+    font-family: "Cormorant Garamond";
+    font-weight: 800;
+    font-style: italic;
+    font-size: clamp(1.25rem, 1.167rem + 0.278vw, 1.5rem);
+    cursor: pointer;
+    
+    
+}
+
+.btn-primary {
+    background-color: var(--main-color-20);
+    color: var(--ivory-20);
+    transition: .3s ease-in-out;
+}
+
+.btn-primary:hover {
+    background-color: var(--ivory-20);
+    color: var(--main-color-20);
+    transform: translateY(-3px);
+    transition: .3s ease-in-out;
+    box-shadow: -4px 4px 10px var(--main-color);
+}
+
+/* ----------------------------------------------------------------------- HERO ------------------------------------ */
+
+.home-hero {
+    height: 100vh;
+    background-image: url('assets/img/hero-photo.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center center;
+
+    .hero-shadow {
+        height: 100%;
+        background: radial-gradient(
+            circle at center,
+            transparent 0%,
+            rgba(21, 10, 14, 0.6) 50%
+        );
+        .hero-content {
+            background-image: url('assets/img/hero-photo.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+
+        nav {     
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            backdrop-filter: blur(5px);
+            background-color: rgba(21, 10, 14, 0.8);
+
+            a {
+                text-decoration: none;
+            }
+            
+            .brand {
+                padding: 1rem 0 1rem 3rem;
+                flex: 1;
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+
+                h1 {
+                    font-size: clamp(2.5rem, 2rem + 1.667vw, 4rem);
+                    transition: .2s ease-in-out;
+                    
+                }
+                
+                .logo-brand {
+                    height: clamp(3.75rem, 3.333rem + 1.389vw, 5rem);
+                    aspect-ratio: 1 / 1;
+                    background-image: url('assets/img/ivory-logo.png');
+                    background-size: contain;
+                    transition: .2s ease-in-out;
+                }
+    
+            }
+
+            .brand:hover {
+                .logo-brand {
+                    background-image: url('assets/img/red-logo.png')
+                }
+
+                h1 {
+                    color: var(--red);
+                }
+            }
+
+            .links {
+                flex: 1;
+                display:flex;
+                list-style-type: none;
+                justify-content: right;
+                gap: 3rem;
+                padding-right: 3rem;
+                align-items: center;
+                a {
+                    text-decoration: none;
+                    font-family: "Cormorant Garamond";
+                    font-size: clamp(2.3rem, 2.067rem + 0.778vw, 3rem);
+                    font-weight: 800;
+                    font-style: italic;
+                    color: var(--red-60);
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    transition: .2s ease-in-out;
+
+                    .line {
+                        transform: scaleX(0);
+                        transition: transform .2s ease-in-out;
+                        display: inline-block;
+                        border-radius: 2px;
+                        width: 5rem;
+                        height: 2px;
+                        background-color: var(--ivory-20)
+                    }
+                }
+    
+                a.active {
+                    color: var(--ivory-20);
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    align-items: center;
+                    .line {
+                        transform: scaleX(1);
+                        transition: transform .2s ease-in-out;
+                        display: inline-block;
+                        border-radius: 2px;
+                        width: 5rem;
+                        height: 2px;
+                        border: 1px solid var(--ivory-20)
+                    }
+                }
+                a.active:hover .line {
+                    transform: scaleX(0);
+                    
+                }
+                a:hover {
+                    color: var(--ivory-20);
+                    .line {
+                        transform: scaleX(1);
+
+                    }
+                }
+                
+            }
+    
+        }
+       
+    
+        
+        .hero-text {
+            padding-top: 6rem;
+            width: 40%;
+            gap: .4rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        
+            h3 {
+                text-align: center;
+                width: 300px;
+                color: var(--red-40);
+            }
+        
+            h1 {
+                font-size: clamp(3rem, 2.667rem + 1.111vw, 4rem);
+                font-weight: 800;    
+            }
+        
+            .line {
+                width: 11.3rem;
+                height: 2px;
+                border: 1px solid var(--ivory-20);
+                border-radius: 2px;
+                
+                transform: scaleX(0);
+                transform-origin: center;
+                transition: transform .3s ease;
+            }
+        
+            h5 {
+                text-align: center;
+                width: 340px;
+                font-family: Inter;
+                font-weight: 300;
+                color: var(--ivory-20);
+            }
+            
+            .btn {
+                margin-top: 1rem;
+                a {
+                    text-decoration: none;
+                    color: var(--ivory-20);
+                }
+            }
+
+            .btn:hover a {
+                color: var(--main-color-20);
+            }
+        }
+        .hero-text:hover .line {
+            transform: scaleX(1);
+        }
+    } 
+}
+
+/* ----------------------------------------------------------------------- INFO ------------------------------------ */
+
+.info {
+    margin: 3rem;
+    background-color: var(--red-80);
+    display: flex;
+
+    .left {
+        flex: 7;
+        margin: 3rem;
+        
+        .info-elements {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: space-between;
+            margin:2rem;
+
+            h5 {
+                color: var(--main-color-40);
+            }
+
+            span {
+                width: 200px;
+                text-align: center;
+                cursor:default;
+                transition: .2s ease-in-out;
+                cursor: pointer;
+
+                h5 {
+                    transition: .2s ease-in-out;
+
+                }
+
+                svg {
+                    height: 4rem;
+                    margin: 1rem;
+
+                    .cls-1 {
+                        transition: .2s ease-in-out;
+                    }
+                }
+                
+            }
+            span:hover {
+                transform: translateY(-6px);
+                h5 {
+                    color: var(--ivory-20);
+
+                }
+                .cls-1 {
+                    
+                    fill: var(--ivory-20);
+                }
+            }
+
+            span:nth-child(1) {
+                width: 9.38;
+            }
+        }
+
+        .info-text {
+            margin:1.5rem;
+            line-height: 2.5rem;
+            color: var(--ivory-20);
+            text-align: end;
+        }
+    }
+    
+    .right {
+        flex: 5;
+        background-image: url('assets/img/home-dish.jpg');
+        background-position: center center;
+        background-repeat: no-repeat;
+        background-size: 100% 100%;
+        transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+    }
+
+    .right:hover {
+        background-size: 110% 110%;
+        background-position: center top;
+    }
+
+    .button {
+        display: flex;
+        justify-content: center;
+        padding: 2rem;
+        a {
+            text-decoration: none;
+            color: var(--ivory-20);
+        }
+    }
+    .btn:hover {
+        a {
+            color: var(--main-color-20);
+        }
+    }
+}
+
+/* ----------------------------------------------------------------------- ORIGINS ------------------------------------ */
+
+.origins {
+    margin: 3rem;
+
+    .origins-content {
+        margin-top: 3rem;
+        display: flex;
+        gap: 3rem;
+        .left {
+            flex: 1;
+            height: 60vh;
+            background-image: url('assets/img/home-story.jpeg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+    
+        }
+        .left:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+        
+        .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 2rem;
+
+            p {
+                color: var(--ivory-20);
+                text-align: end;
+            }
+
+            h5 {
+                color: var(--ivory-20);
+                font-style: italic;
+                text-align: end;
+            }
+        }
+    }
+
+    .carousel {
+        margin: 2rem;
+        display: flex;
+        justify-content: center;
+        gap: 2rem;
+
+        span {
+            border-radius: 50%;
+            height:20px;
+            aspect-ratio: 1 / 1;
+            background-color: var(--red);
+            cursor: pointer;
+            transition: .2s ease-in-out;
+        }
+
+        .active {
+            outline: 1px solid var(--ivory-20);
+            outline-offset: 5px;
+            background-color: var(--ivory-20);
+        }
+
+        span:hover {
+            background-color: var(--red-20);
+        }
+    }
+}
+
+/* ----------------------------------------------------------------------- WINES ------------------------------------ */
+
+.wines {
+    margin: 3rem;
+    display:flex;
+    .left {
+        flex: 7;
+
+        p {
+            margin-top: 2rem;
+            color: var(--ivory-20);
+        }
+
+        .wine-selection {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 11rem;
+
+
+            .selene, .aegean {
+                flex: 1;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+
+                .btn {
+                    a {
+                        text-decoration: none;
+                        color: var(--ivory-20);
+                    }
+                }
+
+                .btn:hover {
+                    a {
+                        color: var(--main-color-20);
+                    }
+                }
+            
+                .wine {
+                    margin-top: 3rem;
+                    margin-bottom: 3rem;
+                    flex: 1;
+                    border-radius: 20px;
+                    display: flex;
+                    align-items: center;
+                    background-color: var(--main-color-20);
+                    padding: 2rem;
+                    gap: 1rem;
+                    text-align: center;
+                    cursor: pointer;
+                    transition: .3s ease-in-out;
+                    h3 {
+                        color: var(--ivory-20);
+                    }
+    
+                    .line {
+                        
+                        display:inline-block;
+                        text-align: center;
+                        width:11.12rem;
+                        height: 2px;
+                        border: 1px solid var(--ivory-20);
+                        border-radius: 2px;
+                        
+                        transform: scaleX(0);
+                        transform-origin: center;
+                        transition: transform .3s ease;
+    
+                    }
+                    p {
+                        margin-top: 1rem;
+                        line-height: 2rem;
+                    }
+                    img {
+                        height: 17.78rem;
+                    }
+                }
+                .wine:hover {
+                    background-color: var(--red-80);
+                    transform: translateY(-6px);
+                    box-shadow: -4px 4px 10px var(--main-color);
+                }
+    
+                .wine:hover .line {
+                    transform: scaleX(1);
+                }
+            }
+
+        }
+    }
+    .right {
+        flex: 5;
+        background-image: url('assets/img/wine.png');
+        background-size: contain;
+        background-position: center center;
+        background-repeat: no-repeat;
+    }
+}
+
+/* ----------------------------------------------------------------------- AWARDS ------------------------------------ */
+
+.awards {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4rem;
+    margin: 3rem;
+    
+    img {
+        height: clamp(7.5rem, 6.208rem + 4.306vw, 11.375rem);
+        transition: .2s ease-in-out;
+        cursor: pointer;
+    }
+
+    img:hover {
+        transform: translateY(-10px);
+    }
+}
+
+/* ----------------------------------------------------------------------- FOOTER ------------------------------------ */
+
+footer {
+    padding: 3rem;
+    background-color: var(--main-color);
+    
+    .logos {
+        
+        margin-bottom: 1rem;
+        display: flex;
+        justify-content: space-between;
+        .logo-brand {
+            cursor: pointer;
+            flex: 1;
+            a {
+                display:flex;
+                align-items: center;
+                gap: 2rem;
+                text-decoration: none;
+
+                .logo-pic {
+                    width: 100px;
+                    aspect-ratio: 1;
+                    background-image: url('assets/img/ivory-logo.png');
+                    transition: .2s ease-in-out;
+                    background-size: contain;
+                    background-repeat: no-repeat;
+                    background-position: center center;
+                    
+                    
+                }
+                
+                .brand-name {
+                    h1 {
+                        font-size: clamp(4rem, 2.125rem + 2.917vw, 5.625rem);  
+                        transition: .2s ease-in-out;
+                    }
+                    
+                    
+                }
+                
+                &:hover {
+                    .brand-name {
+                        h1 {
+                            color: var(--red);
+                        }
+                        h3 {
+                            color:var(--red);
+                        }
+                        
+                    }
+                    
+                    .logo-pic {
+                        
+                        background-image: url('assets/img/red-logo.png');   
+                    }
+                }
+            }
+            }
+            
+        
+        .social {
+            flex: 1;
+            display: flex;
+            justify-content: end;
+            align-items: center;
+            gap: 2rem;
+            img {
+                height: clamp(7.5rem, 7.292rem + 0.694vw, 8.125rem);
+                transition: .3s ease-in-out;
+            }
+            svg {
+                height: clamp(5rem, 4.583rem + 1.389vw, 6.25rem);
+                width: auto;
+                transition: .3s ease-in-out;
+                cursor: pointer;
+            }
+
+            svg:hover {
+                transform: translateY(-10px);
+                fill: var(--red);
+                
+            }
+        }
+    }
+    .privacy {
+        font-family: "Inter";
+        font-size: clamp(0.875rem, 0.667rem + 0.694vw, 1.5rem);
+        font-weight: 200;
+        color: var(--ivory-20);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 2rem;
+
+        .policy {
+            transition: .2s ease-in-out;
+            cursor: pointer;
+        }
+
+        .policy:hover {
+            color: var(--red-40);
+        }
+
+        .v-line {
+            height: 30px;
+            width: 2px;
+            background-color: var(--ivory-20);
+            border-radius: 2px;
+        }
+        
+
+    }
+
+    .subfooter {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        margin-top: 3rem;
+        font-family: "Inter";
+        font-size: clamp(0.875rem, 0.75rem + 0.417vw, 1.25rem);
+        color: var(--ivory-20);
+        font-weight: 200;
+    }
+}
+
+/* ------------------------------------------------------------------- TEAM HERO ------------------------------------ */
+.team {
+    margin: 0;
+    padding: 0;
+    background-color: var(--ivory-20);
+    overflow-x:hidden;
+}
+
+.team::before {
+    content: '';
+    position: fixed;
+    height: 100%;
+    width: 100%;
+    background-image: url('assets/img/Light-texture.png');
+    background-repeat: repeat-y;
+    background-size: cover;
+    background-position: top center;
+    z-index:-9;
+    filter:opacity(37%); 
+}
+
+.team-hero {
+        .hero-content {
+            height: 70vh;
+            background-image: url('assets/img/team.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+        }
+
+        nav {     
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            backdrop-filter: blur(5px);
+            background-color: var(--main-color-80);
+
+            a {
+                text-decoration: none;
+            }
+            
+            .brand {
+                padding: 1rem 0 1rem 3rem;
+                flex: 1;
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+
+                h1 {
+                    font-size: clamp(2.5rem, 2rem + 1.667vw, 4rem);
+                    transition: .2s ease-in-out;
+                    
+                }
+                
+                .logo-brand {
+                    height: clamp(3.75rem, 3.333rem + 1.389vw, 5rem);
+                    aspect-ratio: 1 / 1;
+                    background-image: url('assets/img/ivory-logo.png');
+                    background-size: contain;
+                    transition: .2s ease-in-out;
+                }
+    
+            }
+
+            .brand:hover {
+                .logo-brand {
+                    background-image: url('assets/img/red-logo.png')
+                }
+
+                h1 {
+                    color: var(--red);
+                }
+            }
+
+            .links {
+                flex: 1;
+                display:flex;
+                list-style-type: none;
+                justify-content: right;
+                gap: 3rem;
+                padding-right: 3rem;
+                align-items: center;
+                a {
+                    text-decoration: none;
+                    font-family: "Cormorant Garamond";
+                    font-size: clamp(2.3rem, 2.067rem + 0.778vw, 3rem);
+                    font-weight: 800;
+                    font-style: italic;
+                    color: var(--red-60);
+                    display: flex;
+                    flex-direction: column;
+                    justify-content: center;
+                    align-items: center;
+                    transition: .2s ease-in-out;
+
+                    .line {
+                        transform: scaleX(0);
+                        transition: transform .2s ease-in-out;
+                        display: inline-block;
+                        border-radius: 2px;
+                        width: 5rem;
+                        height: 2px;
+                        border: 1px solid var(--ivory-20)
+                    }
+                }
+    
+                a.active {
+                    color: var(--ivory-20);
+                    display: flex;
+                    justify-content: center;
+                    flex-direction: column;
+                    align-items: center;
+                    .line {
+                        transform: scaleX(1);
+                        transition: transform .2s ease-in-out;
+                        display: inline-block;
+                        border-radius: 2px;
+                        width: 5rem;
+                        height: 2px;
+                        border: 1px solid var(--ivory-20)
+                    }
+                }
+                a.active:hover .line {
+                    transform: scaleX(0);
+                    
+                }
+                a:hover {
+                    color: var(--ivory-20);
+                    .line {
+                        transform: scaleX(1);
+
+                    }
+                }
+                
+            }
+    
+        }
+}
+
+/* ------------------------------------------------------------------- CULINARY TEAM ------------------------------------ */
+
+.culinary-team {
+    margin: 3rem;
+    h1 {
+        color: var(--main-color-20);
+    }
+    .culinary-content {
+        display: flex;
+        gap: 3rem;
+        margin-top: 2rem;
+        .left {
+            width: 100%;
+            padding-top: 35%;
+            flex: 1;
+            background-image: url('assets/img/kitchen-staff.webp');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+        }
+
+        .left:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+    
+        .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            gap:1rem;
+            margin:2rem;
+
+            p {
+                color: var(--main-color-20);
+                font-weight: 300;
+                line-height: 2.5rem;
+            }
+        }
+    }
+}
+
+/* ------------------------------------------------------------------- LEADERSHIP ------------------------------------ */
+
+.leadership {
+    color: var(--ivory-20);
+    margin: 3rem;
+
+    h1 {
+        color: var(--main-color-20);
+    }
+
+    .cards {
+        margin-top: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 3rem;
+        .card {
+            flex: 1;
+            padding: 2rem 4rem;
+            background-color: var(--red);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 1rem;
+            transition: .3s ease-in-out;
+            cursor: pointer;
+            max-width: 50%;
+            min-width: 25rem;
+            height: 48rem;
+            
+            img {
+                height: clamp(18rem, 15.4rem + 8.667vw, 25.8rem);
+                aspect-ratio: 1 / 1;
+            }
+
+            .line {
+                transform: scaleX(0);
+                transition: transform .2s ease-in-out;
+                display: inline-block;
+                border-radius: 2px;
+                width: 10.9rem;
+                height: 2px;
+                background-color: var(--ivory-20);
+                
+            }
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background-color: var(--red-40);
+            box-shadow: -4px 4px 15px var(--main-color-20);
+            .line {
+                transform: scaleX(1)
+            }
+        }
+    }
+
+}
+
+/* ------------------------------------------------------------------- CHEF ------------------------------------ */
+
+.chef {
+    margin: 3rem;
+
+    h1 {
+        color: var(--main-color-20);
+    }
+
+    h2 {
+        color: var(--main-color-20);
+    }
+    .chef-content {
+        display: flex;
+        gap: 3rem;
+        margin-top: 2rem;
+        
+        .left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            justify-content: center;
+            text-align: end;
+            gap:1rem;
+            margin:2rem;
+            
+
+            p {
+                color: var(--main-color-20);
+                font-weight: 300;
+                line-height: 2.5rem;
+            }
+        }
+        
+        .right {
+            flex: 1;
+            width: 100%;
+            padding-top: 35%;
+            background-image: url('assets/img/Head-chef.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+        }
+    
+        .right:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+    }
+}
+
+/* ------------------------------------------------------------------- ROOM ------------------------------------ */
+
+.room {
+    color: var(--ivory-20);
+    margin: 3rem;
+
+    h1 {
+        color: var(--main-color-20);
+    }
+
+    .cards {
+        margin-top: 3rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 3rem;
+        .card {
+            flex: 1;
+            padding: 2rem 2rem;
+            background-color: var(--red);
+            border-radius: 16px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 1rem;
+            transition: .3s ease-in-out;
+            cursor: pointer;
+            min-width: 23rem;
+
+            img {
+                width: 95%;
+                
+            }
+
+            .line {
+                transform: scaleX(0);
+                transition: transform .2s ease-in-out;
+                display: inline-block;
+                border-radius: 2px;
+                width: 10.9rem;
+                height: 2px;
+                background-color: var(--ivory-20)
+                
+            }
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            background-color: var(--red-40);
+            box-shadow: -4px 4px 15px var(--main-color-20);
+            .line {
+                transform: scaleX(1)
+            }
+        }
+    }
+
+}
+
+/* ------------------------------------------------------------------- SOMMELIERS ------------------------------------ */
+
+.sommeliers {
+    padding: 3rem;
+    background-color: var(--red);
+    position: relative;
+    z-index: 9;
+
+    h1 {
+        color: var(--ivory-20);
+    }
+
+    h2 {
+        color: var(--ivory-20);
+    }
+
+    h5 {
+        color: var(--ivory-20);
+        font-weight:300;
+    }
+
+    .senior-sommelier {
+        display: flex;
+        gap: 3rem;
+        margin-top: 2rem;
+
+        .line {
+            transform: scaleX(0);
+            transition: transform .2s ease-in-out;
+            display: inline-block;
+            border-radius: 2px;
+            width: 8rem;
+            height: 2px;
+            background-color: var(--ivory-20);
+            position: relative;
+            right: 1.5rem;
+        }
+
+        .left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: end;
+            justify-content: center;
+            text-align: end;
+            gap:1rem;
+            margin:3rem;
+            
+
+            p {
+                color: var(--ivory-20);
+                font-weight: 300;
+                line-height: 2.5rem;
+            }
+        }
+        
+        .right {
+            width: 100%;
+            padding-top: 35%;
+            flex: 1;
+            background-image: url('assets/img/senior-sommelier.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+        }
+    
+        .right:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+    }
+    .assistant-sommelier {
+        display: flex;
+        gap: 3rem;
+        margin-top: 2rem;
+
+        .line {
+            transform: scaleX(0);
+            transition: transform .2s ease-in-out;
+            display: inline-block;
+            border-radius: 2px;
+            width: 8rem;
+            height: 2px;
+            background-color: var(--ivory-20);
+            position: relative;
+            left: 1.5rem;
+        }
+
+        .left {
+            width: 100%;
+            padding-top: 35%;
+            flex: 1;
+            background-image: url('assets/img/assistant-sommelier.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+        }
+    
+        .left:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+
+        .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: start;
+            justify-content: center;
+            text-align: start;
+            gap:1rem;
+            margin:3rem;
+            
+
+            p {
+                color: var(--ivory-20);
+                font-weight: 300;
+                line-height: 2.5rem;
+            }
+        }
+    }
+}
+
+.senior-sommelier:hover {
+    .line {
+        transform: scaleX(1);
+    }
+}
+
+.assistant-sommelier:hover {
+    .line {
+        transform: scaleX(1);
+    }
+}
+
+.sommeliers::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-image: url('assets/img/Texture.png');
+    background-repeat: repeat-y;
+    background-size: cover;
+    background-position: top center;
+    z-index:-9;
+    filter:opacity(36%); 
+}
+
+/* ------------------------------------------------------------------ MENU HERO ------------------------------------ */
+
+.menu-hero {
+
+    nav {     
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(5px);
+        background-color: var(--main-color-80);
+
+        a {
+            text-decoration: none;
+        }
+        
+        .brand {
+            padding: 1rem 0 1rem 3rem;
+            flex: 1;
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+
+            h1 {
+                font-size: clamp(2.5rem, 2rem + 1.667vw, 4rem);
+                transition: .2s ease-in-out;
+                
+            }
+            
+            .logo-brand {
+                height: clamp(3.75rem, 3.333rem + 1.389vw, 5rem);
+                aspect-ratio: 1 / 1;
+                background-image: url('assets/img/ivory-logo.png');
+                background-size: contain;
+                transition: .2s ease-in-out;
+            }
+
+        }
+
+        .brand:hover {
+            .logo-brand {
+                background-image: url('assets/img/red-logo.png')
+            }
+
+            h1 {
+                color: var(--red);
+            }
+        }
+
+        .links {
+            flex: 1;
+            display:flex;
+            list-style-type: none;
+            justify-content: right;
+            gap: 3rem;
+            padding-right: 3rem;
+            align-items: center;
+            a {
+                text-decoration: none;
+                font-family: "Cormorant Garamond";
+                font-size: clamp(2.3rem, 2.067rem + 0.778vw, 3rem);
+                font-weight: 800;
+                font-style: italic;
+                color: var(--red-60);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: .2s ease-in-out;
+
+                .line {
+                    transform: scaleX(0);
+                    transition: transform .2s ease-in-out;
+                    display: inline-block;
+                    border-radius: 2px;
+                    width: 5rem;
+                    height: 2px;
+                    border: 1px solid var(--ivory-20)
+                }
+            }
+
+            a.active {
+                color: var(--ivory-20);
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                .line {
+                    transform: scaleX(1);
+                    transition: transform .2s ease-in-out;
+                    display: inline-block;
+                    border-radius: 2px;
+                    width: 5rem;
+                    height: 2px;
+                    border: 1px solid var(--ivory-20)
+                }
+            }
+            a.active:hover .line {
+                transform: scaleX(0);
+                
+            }
+            a:hover {
+                color: var(--ivory-20);
+                .line {
+                    transform: scaleX(1);
+
+                }
+            }
+            
+        }
+    }
+
+
+    .hero-content {
+        display: flex;
+        margin: 3rem;
+        .left {
+            margin: 9rem 3rem;
+            flex: 3;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 3rem;
+            .title {
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: end;
+                h1 {
+                    font-size: clamp(3.75rem, 3.125rem + 2.083vw, 5.625rem);
+                    color: var(--red);
+                }
+                h5 {
+                    font-size: clamp(2.5rem, 2.333rem + 0.556vw, 3rem);;
+                    color: var(--ivory-20);
+                }
+            }
+
+            h4 {
+                font-size: clamp(1.5rem, 1.25rem + 0.833vw, 2.25rem);
+                position: relative;
+                left: 6%;
+                color: var(--ivory-20);
+                width: 80%;
+            }
+
+            .btn {
+
+                a {
+                    text-decoration: none;
+                    color: var(--ivory-20);
+                }
+            }
+
+            .btn:hover {
+                a {
+                    color: var(--main-color-20);
+
+                }
+            }
+        }
+        .right {
+            flex: 4;
+            background-image: url('assets/img/hero-menu.png');
+            background-size: contain;
+            background-position: center center;
+            background-repeat: no-repeat;
+        }
+    }
+    
+}
+
+/* ------------------------------------------------------------------ TASTING ------------------------------------ */
+
+.tasting {
+    margin: 3rem;
+
+    .menus {
+        margin: 3rem;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        h1 {
+            color: var(--red-60);
+            transition: .2s ease-in-out;
+        }
+
+        h5 {
+            color: var(--ivory-20);
+            font-weight: 400;
+        }
+
+        p {
+            color: var(--ivory-20);
+            font-style: italic;
+            font-size: clamp(1rem, 0.917rem + 0.278vw, 1.25rem);
+        }
+
+        .dish {
+            display: flex;
+            flex-direction: column;
+            gap: .5rem;
+            transition: transform .2s ease-in-out;
+            cursor: pointer;
+
+        }
+
+        .dish:hover {
+            transform: translateY(-4px);
+
+            h5 {
+                color: var(--red-40);
+
+            }
+
+            p {
+                color: var(--red-40);
+            }
+        }
+
+        .selene {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            gap: 2rem;
+
+        }
+
+        .line {
+            transform: scaleY(0);
+            transition: transform .2s ease-in-out;
+            display: inline-block;
+            height: 36.875rem;
+            width: 2px;
+            border-radius: 2px;
+            background-color: var(--ivory-20);
+        }
+
+        .salt {
+            margin-left: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: start;
+            gap: 2rem;
+
+        }
+
+        
+        
+        .selene:hover {
+            h1 {
+                color: var(--ivory-20);
+            }
+        }
+        
+        .salt:hover {
+            h1 {
+                color: var(--ivory-20);
+            }
+        }
+    }
+    
+    .menus:hover {
+        .line {
+            transform: scaleY(1);
+        }
+
+    }
+}
+
+/* ------------------------------------------------------------------ SIGNATURE ------------------------------------ */
+
+.signature {
+    margin: 3rem;
+    .card {
+        margin: 3rem 0;
+        padding: 3rem;
+        background-color: var(--ivory-20);
+        border-radius: 50px;
+
+        h1 {
+            color: var(--red-80);
+        }
+
+        h5 {
+            color: var(--main-color-20);
+            font-weight: 300;
+        }
+
+        h4 {
+            color: var(--red-80);
+            
+        }
+
+        p {
+            color: var(--main-color-20);
+        }
+        .btn {
+            a {
+                text-decoration: none;
+                color: var(--ivory-20);
+            }
+        }
+        .btn:hover {
+            background-color: var(--red-60);
+            a {
+                color: var(--ivory-20);
+            }
+        }
+
+        .signature1 {
+            margin-top: 2rem;
+            display: flex;
+             
+            .left {
+                flex: 7;
+                height: 35.188rem;
+                background-image: url('assets/img/signature1.png');
+                background-size: contain;
+                background-position: center center;
+                background-repeat: no-repeat;
+            }
+
+            .right {
+                flex: 5;
+                margin: 4rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: start;
+                gap: 2rem;
+
+                .dish-title {
+                    width: 100%;
+                }
+
+                .btn {
+                    position: relative;
+                    left: 20%;
+                }
+
+                
+            }
+        }
+
+        .signature2 {
+            display: flex;    
+            
+            .left {
+                flex: 7;
+                margin: 4rem;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: start;
+                gap: 2rem;
+                
+                .dish-title {
+                    width: 100%;
+                }
+                
+                .btn {
+                    position: relative;
+                    left: 20%;
+                }   
+            }
+            .right {
+                flex: 5;
+                height: 35.188rem;
+                background-image: url('assets/img/signature2.png');
+                background-size: contain;
+                background-position: center center;
+                background-repeat: no-repeat;
+            }
+        }
+    }
+}
+
+/* ------------------------------------------------------------------ KITCHEN ------------------------------------ */
+
+.kitchen {
+    margin: 3rem;
+    display: flex;
+    flex-direction: column;
+    .signature3, .signature5 {
+        margin: 3rem 9.5rem;
+        flex: 1;
+        display: flex;
+        gap: 3rem;
+
+        .left {
+            height: 38.25rem;
+            flex: 1;
+            background-image: url('assets/img/signature3.jpg');
+            background-size: 100% 100%;
+            background-repeat: no-repeat;
+            background-position: center center;
+            aspect-ratio: 1 / 1;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+            
+
+        }
+
+        .left:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+
+        .right {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            justify-content: center;
+            align-items: start;
+
+            h1 {
+                color: var(--red-60);
+            }
+
+            p {
+                color: var(--ivory-20);
+            }
+        }
+    }
+
+    .signature4 {
+        margin: 3rem 9.5rem;
+        flex: 1;
+        display: flex;
+        gap: 3rem;
+
+        .left {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+            justify-content: center;
+            align-items: start;
+            
+            h1 {
+                color: var(--red-60);
+            }
+            
+            p {
+                color: var(--ivory-20);
+            }
+        }
+        .right {
+            height: 38.25rem;
+            flex: 1;
+            background-image: url('assets/img/signature4.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: center center;
+            transition: background-size .7s ease-in-out, background-position .7s ease-in-out;
+    
+        }
+
+        .right:hover {
+            background-size: 110% 110%;
+            background-position: center top;
+        }
+    }
+
+    .signature5 {
+        .left {
+            background-image: url('assets/img/signature5.jpg');
+        }
+    }
+}
+
+/* ------------------------------------------------------------------ CONTACT HERO ------------------------------------ */
+
+.contact-hero {
+    .hero-content {
+        height: 70vh;
+        background-image: url('assets/img/oia.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+    }
+
+    nav {     
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        backdrop-filter: blur(5px);
+        background-color: var(--main-color-80);
+
+        a {
+            text-decoration: none;
+
+            .brand {
+                padding: 1rem 0 1rem 3rem;
+                flex: 1;
+                display: flex;
+                gap: 2rem;
+                align-items: center;
+
+                h1 {
+                    font-size: clamp(2.5rem, 2rem + 1.667vw, 4rem);
+                    transition: .2s ease-in-out;        
+                }
+                
+                .logo-brand {
+                    height: clamp(3.75rem, 3.333rem + 1.389vw, 5rem);
+                    aspect-ratio: 1 / 1;
+                    background-image: url('assets/img/ivory-logo.png');
+                    background-size: contain;
+                    transition: .2s ease-in-out;
+                }
+
+            }
+            
+            .brand:hover {
+                .logo-brand {
+                    background-image: url('assets/img/red-logo.png')
+                }
+                
+                h1 {
+                    color: var(--red);
+                }
+            }    
+        }
+
+        .links {
+            flex: 1;
+            display:flex;
+            list-style-type: none;
+            justify-content: right;
+            gap: 3rem;
+            padding-right: 3rem;
+            align-items: center;
+            a {
+                text-decoration: none;
+                font-family: "Cormorant Garamond";
+                font-size: clamp(2.3rem, 2.067rem + 0.778vw, 3rem);
+                font-weight: 800;
+                font-style: italic;
+                color: var(--red-60);
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+                transition: .2s ease-in-out;
+
+                .line {
+                    transform: scaleX(0);
+                    transition: transform .2s ease-in-out;
+                    display: inline-block;
+                    border-radius: 2px;
+                    width: 5rem;
+                    height: 2px;
+                    border: 1px solid var(--ivory-20)
+                }
+            }
+
+            a.active {
+                color: var(--ivory-20);
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                align-items: center;
+                .line {
+                    transform: scaleX(1);
+                    transition: transform .2s ease-in-out;
+                    display: inline-block;
+                    border-radius: 2px;
+                    width: 5rem;
+                    height: 2px;
+                    border: 1px solid var(--ivory-20)
+                }
+            }
+            a.active:hover .line {
+                transform: scaleX(0);
+                
+            }
+            a:hover {
+                color: var(--ivory-20);
+                .line {
+                    transform: scaleX(1);
+
+                }
+            }   
+        }       
+    }
+}
+
+/* ------------------------------------------------------------------ RESERVE ------------------------------------ */
+
+.reserve {
+    margin: 3rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 2rem;
+
+    h4 {
+        color: var(--red-60);
+        font-weight: 400;
+    }
+
+    strong {
+        font-size: clamp(1.875rem, 1.75rem + 0.417vw, 2.25rem);
+    }
+
+    form {
+        
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 1rem;
+
+        input {
+            padding-left: 1rem;
+            height: 2.188rem;
+            border: none;
+            background-color: rgba(238, 212, 207, .6);
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+        }
+
+        input::placeholder {
+            margin-left: 1rem;
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+            opacity: 80%;
+        }
+
+        input:focus {
+            outline: 2px solid var(--red-40);
+            background-color: var(--ivory-20);
+        }
+
+        input:valid {
+            background-color: var(--ivory-20);
+        }
+
+        textarea {
+            resize: none;
+            padding: 1rem;
+            width: clamp(31rem, 22.333rem + 28.889vw, 57rem);
+            height: 10rem;
+            border: none;
+            background-color: rgba(238, 212, 207, .6);
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+        }
+
+        textarea::placeholder {
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+            opacity: 80%;
+        }
+
+        textarea:focus {
+            outline: 2px solid var(--red-40);
+            background-color: var(--ivory-20);
+        }
+
+        textarea:valid {
+            background-color: var(--ivory-20);
+        }
+
+        select {
+            
+            height: 2.188rem;
+            border: none;
+            background-color: rgba(238, 212, 207, .6);
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+            cursor: pointer;
+        }
+
+        select::placeholder {
+            color: var(--main-20);
+            font-family: "Cormorant Garamond";
+            font-style: italic;
+            font-weight: 800;
+            font-size: 1.25rem;
+            opacity: 80%;
+        }
+
+        select:focus {
+            outline: 2px solid var(--red-40);
+            background-color: var(--ivory-20);
+        }
+
+        select:valid {
+            background-color: var(--ivory-20);
+        }
+
+        .name-surname {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+
+            input {
+                width: clamp(15rem, 10.667rem + 14.444vw, 28rem);
+            }
+        }
+
+        .email-phone {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+
+            #email {
+                width: clamp(18rem, 12.667rem + 17.778vw, 34rem);
+            }
+
+            #phone {
+                width: clamp(12rem, 8.667rem + 11.111vw, 22rem);
+            }
+        }
+
+        .date-guests {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 1rem;
+
+
+            #date {
+                text-align: center;
+                width: clamp(12rem, 8.667rem + 11.111vw, 22rem);
+                cursor: pointer;
+            }
+
+            #time {
+                text-align: center;
+                width: clamp(12rem, 8.667rem + 11.111vw, 22rem);
+                cursor: pointer;
+            }
+
+            #guests {
+                text-align: center;
+                width: clamp(5rem, 3rem + 6.667vw, 11rem);
+            }
+        }
+
+        .submit {
+            width: clamp(30rem, 21rem + 30vw, 57rem);
+            display: flex;
+            justify-content: space-between;
+
+            .privacy {
+                display: flex;
+                align-items: center;
+                gap: 1rem;
+                .check-text {
+                    font-family: "Cormorant Garamond";
+                    font-size: clamp(1rem, 0.917rem + 0.278vw, 1.25rem);
+                    color: var(--ivory-20);
+                }
+            }
+            .privacy input[type="checkbox"] {
+                appearance: none;
+                -webkit-appearance: none;
+                width: 20px;
+                height: 20px;
+                border: 2px solid var(--ivory-20);
+                border-radius: 4px;
+                background-color: transparent;
+                cursor: pointer;
+                position: relative;
+                transition: 0.2s ease-in-out;
+            }
+
+            
+            .privacy input[type="checkbox"]:checked {
+                background-color: transparent;
+                border-color: var(--ivory-20);
+                background-image: url('assets/img/check.svg');
+                background-size: contain;
+                background-position: center center;
+                background-repeat: no-repeat;
+            }
+            .privacy input[type="checkbox"]:hover {
+                border: 2px solid var(--red-40);
+            }
+
+            .privacy input[type="checkbox"]:checked:hover {
+                border: 2px solid var(--red-40);
+            }
+            .privacy input[type="checkbox"]:focus {
+                outline: none;
+            }
+            
+        }
+    }
+}
+
+/* ------------------------------------------------------------------ DETAILS ------------------------------------ */
+
+.details-contact {
+    text-align: center;
+
+    .details {
+        display: flex;
+        justify-content: center;
+        align-items: start;
+        flex-wrap: wrap;
+        margin: 3rem;
+        gap: 3.125rem;
+        
+
+        h2 {
+            color: var(--red-80);
+            transition: .2s ease-in-out;
+        }
+
+        h5 {
+            color: var(--ivory-20);
+            transition: .2s ease-in-out;
+        }
+
+        p {
+            color: var(--ivory-20);
+            transition: .2s ease-in-out;
+        }
+
+        .detail {
+            flex: 1 1 250px;
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            cursor: pointer;     
+            transition: .3s ease-in-out;
+            
+        }
+
+        .detail:hover {
+            
+            transform: translateY(-10px);
+            h2 {
+               color: var(--ivory-20); 
+            }
+
+            h5 {
+                color: var(--red-80);
+            }
+
+            p {
+                color: var(--red-80);
+            }
+        }
+    }
+}
+
+/* ------------------------------------------------------------------ LOGO ------------------------------------ */
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    .logo {
+        margin: 3rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        cursor: pointer;
+        transition: .2s ease-in-out;
+        
+    
+    
+        .logo-pic {
+            width: 20rem;
+            height: 20rem;
+            background-image: url(assets/img/ivory-logo.png);
+            background-size: contain;
+            background-position: center center;
+            background-repeat: no-repeat;
+            transition: .2s ease-in-out;
+        }
+        
+        a {
+            text-align: center;
+            text-decoration: none;
+            h1 {
+                font-size: 90px;
+                font-weight: 300;
+                transition: .2s ease-in-out;
+            }
+        
+            h3 {
+                font-size: 70px;
+                font-weight: 300;
+                color: var(--ivory-20);
+                transition: .2s ease-in-out;
+            }
+
+        }
+    }
+
+}
+
+.logo:hover {
+    transform: translateY(-10px);
+
+    .logo-pic {
+        background-image: url('assets/img/red-logo.png');
+    }
+    a {
+        h1 {
+            color: var(--red);
+            }
+        
+        h3 {
+            color: var(--red);
+        }
+    }
+}
+
+/* ------------------------------------------------------ MEDIA QUERIES ------------------------------------ */
+@media (max-width: 1300px) {
+    .home-hero {
+        .hero-shadow {
+            background-color: rgba(21, 10, 14, .4);
+            .hero-text {
+                z-index: -9;
+                justify-content: center;
+                align-items: center;
+                width: 100%;
+                padding: 2rem;
+
+                .line {
+                    transform: scaleX(1);
+                }
+            }
+        }
+    }
+    .info {
+        margin: 1rem;
+        flex-direction: column;
+        align-items: center;
+        
+        
+        .left {
+            text-align: center;
+            margin-bottom: 0;
+            .info-elements {
+                gap: 1rem;
+                justify-content: center;
+            }
+            
+            .info-text {
+                text-align: center;
+                line-height: 2rem;
+            }
+        }
+
+        .right {
+            flex: clamp(22rem, 16rem + 20vw, 40rem);
+            width: clamp(22rem, 16rem + 20vw, 40rem);
+            margin: 2rem;
+        }
+    }
+
+    .origins {
+        text-align: center;
+        margin: 1rem;
+        .origins-content {
+            flex-direction: column;
+            gap: 1rem;
+
+            .left {
+                flex:25rem;
+                background-size: contain;
+                background-position: top center;
+
+            }
+
+            .left:hover {
+                background-size: contain;
+                background-position: top center;
+                
+            }
+
+            .right {
+                p {
+                    text-align: center;
+
+                }
+            }
+
+        }
+    }
+    .kitchen {
+        margin: 0;
+        text-align:center;
+        .signature3, .signature5 {
+            align-items: center;
+            margin: 2rem;
+            flex-direction: column-reverse;
+            
+            .left {
+                background-size: contain;
+                flex: clamp(25rem, 21.667rem + 11.111vw, 35rem);
+                width: clamp(25rem, 21.667rem + 11.111vw, 35rem);
+            }
+            .right {
+                align-items: center;
+
+            }
+            
+            .left:hover {
+                background-size: contain;
+                background-position: center center;
+    
+            }
+        }
+
+        .signature4 {
+            flex-direction: column;
+            align-items: center;
+            margin: 2rem;
+            .left {
+                align-items: center;
+            }
+
+            .right {
+                background-size: contain;
+                flex: clamp(25rem, 21.667rem + 11.111vw, 35rem);
+                width: clamp(25rem, 21.667rem + 11.111vw, 35rem);
+            }
+
+            .right:hover {
+                background-size: contain;
+                background-position: center center;
+    
+            }
+        }
+    }
+
+    .chef {
+        margin: 1.5rem;
+        text-align: center;
+        
+        .chef-content {
+            margin: 1rem;
+            flex-direction: column;
+            .right {
+                background-size: contain;
+                flex: 20rem;
+            }
+
+            .right:hover {
+                background-size: contain;
+                background-position: center center;
+            }
+
+            .left {
+                margin: 0;
+                text-align: center;
+                align-items: center;
+                p {
+                    line-height: 1.8rem;
+                }
+            }
+        }
+    }
+
+    .room {
+        text-align: center;
+    }
+
+    .sommeliers {
+        text-align: center;
+        margin: 0;
+        
+        .senior-sommelier {
+            margin: 0;
+            padding: 0;
+            flex-direction: column;
+            gap: 1rem;
+
+            .line {
+                position: relative;
+                right: 0;
+                transform: scaleX(1);
+            }
+            .right {
+                background-size: contain;
+                flex: 20rem;
+
+            }
+
+            .right:hover {
+                background-size: contain;
+                background-position: center center;
+            }
+
+            .left {
+                margin: 0;
+                text-align: center;
+                align-items: center;
+                p {
+                    line-height: 1.8rem;
+                }
+            }
+        }
+
+        .assistant-sommelier {
+            margin: 0;
+            padding: 0;
+            flex-direction: column-reverse;
+            gap: 1rem;
+
+            .line {
+                position: relative;
+                left: 0;
+                transform: scaleX(1);
+            }
+            .left {
+                background-size: contain;
+                flex: 20rem;
+
+            }
+
+            .left:hover {
+                background-size: contain;
+                background-position: center center;
+            }
+
+            .right {
+                margin: 0;
+                text-align: center;
+                align-items: center;
+                p {
+                    line-height: 1.8rem;
+                }
+            }
+        }
+    }
+
+    .menu-hero {
+        .hero-content {
+            margin: 3rem .5rem;
+            gap: 2rem;
+            flex-direction: column;
+
+            .left {
+                margin: 1rem;
+                flex: 1;
+                h4 {
+                    left: 0;
+                    width: 90%;
+                    text-align: center;
+                    z-index: -9
+                    
+                }
+            }
+            .right {
+                flex: 25rem;
+            }
+        }
+    }
+}
+@media (max-width: 1100px) {
+    .wines {
+        flex-direction: column;
+        .left {
+            .wine-selection {
+                gap: 2rem;
+            }
+        }
+        
+        .right {
+            flex: 25rem;
+            width: 100%;
+    
+        }
+    }
+
+    .culinary-team {
+        margin: 1.5rem;
+        text-align: center;
+        .culinary-content {
+            
+            flex-direction: column-reverse;
+            .left {
+                background-size: contain;
+                flex: 20rem;
+            }
+
+            .left:hover {
+                background-size: contain;
+                background-position: center center;
+            }
+
+            .right {
+                margin: 0;
+                p {
+                    line-height: 1.8rem;
+                }
+            }
+        }
+    }
+
+    .tasting {
+        margin: .5rem;
+        text-align: center;
+        .menus {
+            flex-direction: column;
+            .line {
+                height: 2px;
+                width: 80%;
+                transform: scaleX(1);
+            }
+
+            .selene {
+                align-items:center;
+            }
+        }
+    }
+
+    .signature {
+        margin:1rem;
+        text-align: center;
+
+        .card {
+            text-align:center;
+            padding: 2rem;
+            .signature1 {
+                flex-direction: column;
+                
+                .left {
+                    flex: 20rem;
+                    
+                }
+                .right {
+                    margin: 0 0 1rem 0;
+                    text-align: center;
+                    align-items: center;
+                    justify-content: center;
+
+                    .btn {
+                        left: 0;
+                    }
+                }
+            }
+
+            .signature2 {
+                flex-direction: column-reverse;
+                
+                .right {
+                    flex: 30rem;
+                    
+                }
+                .left {
+                    margin: 1rem 0 1rem 0;
+                    text-align: center;
+                    align-items: center;
+                    justify-content: center;
+
+                    .btn {
+                        left: 0;
+                    }
+                }
+            }
+        }
+    }
+
+    footer {
+        .logos {
+            
+            flex-direction: column;
+            gap: 2rem;
+            justify-content: center;
+            align-items: center;
+
+            .logo-brand {
+                a {
+                    flex-direction: column;
+
+                    .brand-name {
+                        width: 12rem;
+                        text-align: center;
+                    }
+                }
+            }
+        }
+        
+    }
+}
+
+@media (max-width: 530px) {
+
+    .leadership {
+        
+        .cards {
+            margin: 1rem;
+            .card {
+                height: 35rem;
+                
+                .line {
+                    border: 1px solid var(--ivory-20);
+                    transform: scaleX(1);
+                }
+                
+            }
+
+        }
+    }
+    .team-hero {
+        .hero-content {
+            background-image: url('assets/img/team-mobile.webp');
+        }
+    }
+
+
+    .contact-hero {
+        .hero-content {
+            background-image: url('assets/img/oia-mobile.jpg');
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-position: top center;
+
+        }
+    }
+    .reserve {
+        margin: 3rem;
+        form {
+
+            textarea {
+                width: 28rem;
+            }
+
+            .name-surname {
+                input{
+                    width: 13.5rem;
+                }
+            }
+
+            .email-phone {
+                #email {
+                    width: 16rem;
+
+                }
+
+                #phone {
+                    width: 11rem;
+                }
+            }
+
+            .date-guests {
+                #date{
+                    width: 10rem;
+                }
+                #time{
+                    width: 10rem;
+                }
+
+                #guests {
+                    width: 6rem;
+                }
+            }
+
+            .submit {
+                width: 28rem;
+            }
+        }
+    }
+
+    footer {
+        .logos {
+            flex-direction: column;
+            gap: 2rem;
+
+        }      
+    }
+}
